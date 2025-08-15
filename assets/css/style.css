@@ -1,0 +1,62 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: rgb(182, 107, 107);
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    gap: 2rem;
+}
+
+button{
+    padding: 1.5rem 3.rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 0.5rem;
+    background: rgb(128, 59, 197);
+    cursor: pointer;
+    transition: all 350ms ease-in-out;
+}
+
+button:hover{
+    background: rgb(108, 56, 160);
+    color: rgb(105, 132, 155);
+}
+
+
+
+
+
+
+
+.hide-modal{
+
+    opacity: 0;
+    visibility: visible;
+}
+
+.show-modal{
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-login, .modal-register{
+    position: fixed;
+    top: 0;
+    left: o;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    ala
+    background: rgba(0, 0, 0, 0.708);
+}
